@@ -4,9 +4,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng set-env.js && ng build",
-    "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "build": "node set-env.js && ng build"
   },
   "private": true,
   "packageManager": "npm@11.19.0",
